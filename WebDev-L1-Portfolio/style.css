@@ -169,3 +169,51 @@ footer {
         font-size: 32px;
     }
 }
+/* Avatar */
+.avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffb347;
+    color: #1d2b44;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Project cards */
+.project-card + .project-card {
+    margin-top: 20px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #2f5d9e;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+.project-card a:hover {
+    border-bottom-color: #2f5d9e;
+}
+
+/* Contact links */
+footer p {
+    margin-bottom: 6px;
+}
+
+footer a {
+    color: #ffb347;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
